@@ -8,4 +8,4 @@ I have started learning Github and this is my frist step in learning
 - **Collaborate:** Contribute to real open-source projects.
 
 ## Checking on the edit Options or the commit Methodology##
-** Add 4th learning goal to README**
+**Add 4th learning goal to README**
